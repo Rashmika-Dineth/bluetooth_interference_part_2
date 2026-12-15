@@ -182,3 +182,47 @@ The Renesas RA4M1 includes a General PWM Timer (GPT) peripheral, which can gener
 - The implementation was subsequently tested with the modularised conveyor belt system, where it demonstrated successful wireless control and stable motor operation.
 
         Overall conclusion: Separating time-critical pulse generation from the software execution flow using the Renesas RA4M1 GPT peripheral provided a successful solution to the Bluetooth-related timing problem. The approach also demonstrated that the Arduino UNO R4 WiFi's dual-processor architecture and hardware timer capabilities can be effectively utilised for wireless control applications requiring high-frequency step pulse generation.
+
+<table>
+  <tr>
+    <td>
+      <img src="./part_3/Images/Image_9.jpg" alt="DOBOT M1 SCARA – Day 1" width="500">
+    </td>
+    <td>
+      <img src="./part_3/Images/Image_10.jpg" alt="DOBOT M1 SCARA – Day 1" width="500">
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="./part_3/Images/Image_11.jpg" alt="DOBOT M1 SCARA – Day 1" width="500">
+    </td>
+    <td>
+      <img src="./part_3/Images/Image_12.jpg" alt="DOBOT M1 SCARA – Day 1" width="500">
+    </td>
+  </tr>
+</table>
+
+### Application Interface and Source Code
+
+#### Desktop Application GUI
+
+The screenshot below shows the graphical user interface of the developed Windows-based Python application.
+
+  ![](./part_3/Images/3.jpg)
+
+#### Python Source Code
+
+The Python source code used to develop the desktop application is included below for project documentation and future development.
+
+[python gui code](./part_3/Code/gui.py)
+
+#### Arduino Source Code
+
+[Bluetooth arduiono code](./part_3/Code/bluetooth_speed_control/bluetooth_speed_control.ino)
+
+#### Additional Results
+
+The Windows-based Python application was successfully tested, and all implemented functions passed the tests. Bluetooth communication, conveyor control and proximity-sensor data reception worked as expected during testing. This confirms that the desktop application can communicate with the conveyor controller and provide the intended monitoring and control functionality.
+
+
+
